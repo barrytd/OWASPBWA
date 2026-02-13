@@ -1,6 +1,6 @@
-# 🛡️ DVWA Security Assessment -- Web Application Testing Lab
+# DVWA Security Assessment -- Web Application Testing Lab
 
-## 📌 Overview
+## Overview
 
 This project documents a structured security assessment of **Damn
 Vulnerable Web Application (DVWA)** performed in a controlled lab
@@ -14,7 +14,7 @@ reporting - Thinking like both attacker and defender
 
 ------------------------------------------------------------------------
 
-## 🔍 Scope
+## Scope
 
 -   **Target:** DVWA (OWASP Broken Web Applications VM)
 -   **Environment:** Isolated VirtualBox lab
@@ -23,7 +23,7 @@ reporting - Thinking like both attacker and defender
 
 ------------------------------------------------------------------------
 
-## 🧪 Vulnerabilities Assessed
+## Vulnerabilities Assessed
 
 ### 1️⃣ SQL Injection (Classic & Blind)
 
@@ -98,7 +98,7 @@ reporting - Thinking like both attacker and defender
 
 ------------------------------------------------------------------------
 
-## 🧠 Key Security Lessons
+## Key Security Lessons
 
 -   Input filtering is not security --- validation and parameterization
     are required.
@@ -113,7 +113,7 @@ reporting - Thinking like both attacker and defender
 
 ------------------------------------------------------------------------
 
-## 📄 Reporting Practice
+## Reporting Practice
 
 A structured professional penetration test report was created
 documenting:
@@ -129,7 +129,7 @@ communication and structured documentation.
 
 ------------------------------------------------------------------------
 
-## 🎯 Next Goals
+## Next Goals
 
 -   Improve Burp Suite proficiency
 -   Practice Active Directory exploitation
